@@ -14,57 +14,93 @@
 </head>
 <body>
 <h1>Privacy Policy — Tactical Squad Manager</h1>
-<p class="meta">CANONICAL TEXT — merged Nov 28, 2026. Status: FINAL TEXT — all placeholders filled December 3, 2026, per Colton's instruction.<br>
+<p class="meta">Status: PREPARED FOR THE TRACKING BUILD — December 3, 2026. Effective when the version containing gameplay tracking is released. Versions without gameplay tracking collect nothing (see §1).<br>
 Platform: Google Play (Android) only. Applies to: Tactical Squad Manager (Godot), developed by PromptPimp Apps ("we," "us").</p>
 
 <h2>1. The short version</h2>
-<p>The current build of Tactical Squad Manager is a <strong>fully offline, single-player game</strong>. It has <strong>no user accounts, no login, no analytics, no advertising, no tracking, and no network features</strong>. The only data the game stores is your game progress, saved <strong>on your own device</strong>. We (the developer) receive <strong>none</strong> of it. The Game does not collect, store, transmit, sell, or share any personal information.</p>
-<p>If a future version of the Game adds online features, purchases, or any other data practice, this policy will be updated <strong>before</strong> that version is released, and the updated policy will describe exactly what changed.</p>
+<p><strong>The current build</strong> of Tactical Squad Manager is a fully offline, single-player game with <strong>no user accounts, no login, no analytics, no advertising, no tracking, and no network features</strong>. It stores only your game progress, <strong>on your own device</strong>. We receive <strong>none</strong> of it.</p>
+<p><strong>The tracking build (in development, not yet released):</strong> the developer has decided that gameplay tracking will be part of the live game for all players, so the game can be improved from real play and in-game rewards can be awarded fairly. When a version with gameplay tracking is released, the game will collect the gameplay and technical data listed in §2 and send it to our backend. That is the <strong>only</strong> data that version collects: there is still <strong>no advertising, no sale of data, and no third-party advertising tracking</strong> in any version. This policy will be the live policy for that version, posted <strong>before</strong> it ships.</p>
 
-<h2>2. Information we collect</h2>
-<p><strong>None.</strong> The current build does not collect, transmit, or receive any personal information or usage data. Specifically, the current build does <strong>not</strong> collect:</p>
+<h2>2. Information we collect (versions with gameplay tracking)</h2>
+<p>In a version that includes gameplay tracking, the Game collects and sends to our backend:</p>
 <ul>
-<li>Names, email addresses, or any contact information</li>
-<li>Account credentials (there are no accounts)</li>
-<li>Location data</li>
-<li>Contacts, photos, files, microphone, or camera data — the Game does not request these permissions</li>
-<li>Device identifiers, advertising identifiers, or device fingerprints for tracking</li>
-<li>Usage analytics, behavioral data, telemetry, or crash reports (no analytics or crash-reporting SDK is included)</li>
+<li><strong>Sessions and play time</strong> — when you play, how long a session lasts, and how often you play.</li>
+<li><strong>Match results</strong> — matches played, wins, losses, and draws.</li>
+<li><strong>In-game performance stats</strong> — kills and deaths, plants and defuses, XP and level, and Credits earned and spent (Credits are a virtual currency with no real-money value).</li>
+<li><strong>Feature usage</strong> — which game modes, maps, and features you use, and how often.</li>
+<li><strong>Progress and achievements</strong> — your in-game progress, unlocked content, and achievements.</li>
+<li><strong>Device and technical information</strong> — your device model, your Android version, and the game version you are running.</li>
+<li><strong>Crash and performance information</strong> — crash reports and basic performance data so we can find and fix problems.</li>
+<li><strong>Feedback and bug reports you choose to send</strong> — through the game's in-game feedback tab (in the options/pause menu) or by email: the category you pick, the text of your note, and — only if you choose to attach it — one screenshot of the game screen. The game also attaches context to a submitted note automatically: the game mode and map you were on, the match/session time, the game and build version, and your device model and Android version.</li>
+<li><strong>A player ID</strong> — a random identifier the game generates so your stats belong to your game and rewards can be awarded to the right player. It is not your name or email address.</li>
+</ul>
+<p>This data is stored on the game's backend (currently planned: Supabase, the same backend used by the Game Tester Hub) and is used only as described in §5.</p>
+
+<h2>3. What we do NOT collect</h2>
+<p>In every version of the Game, including the tracking build, we do <strong>not</strong> collect:</p>
+<ul>
+<li>Your real name, postal address, or phone number — none is required to play. (If you email us or include contact details in a feedback report, we receive what you send — see §2.)</li>
+<li>Your contacts, photos, files, or camera or microphone data — the Game does not request these. The one exception is a screenshot of the game screen that <strong>you choose</strong> to attach to a feedback note (see §2): nothing is captured or sent unless you submit the note.</li>
+<li>Precise location data.</li>
+<li>Advertising identifiers, and we do not use any third-party advertising or cross-app tracking.</li>
+<li>We do <strong>not sell</strong> your data to anyone, ever.</li>
 </ul>
 
-<h2>3. Information stored on your device</h2>
-<p>The game saves the following <strong>locally on your device only</strong> (in the app's private storage): your generated roster, squad selection, and character progress (XP, tiers); your in-game currency balances (Credits — a virtual currency with no real-money value); settings and match history created during play.</p>
-<p>This data never leaves your device. It is not accessible to us. It is deleted when you uninstall the app or clear the app's data. We cannot access it, restore it, or delete it for you, because we never receive it.</p>
+<h2>4. Information stored on your device</h2>
+<p>The game saves the following <strong>locally on your device</strong> (in the app's private storage):</p>
+<ul>
+<li>Your generated roster, squad selection, and character progress (XP, tiers)</li>
+<li>Your in-game currency balances (Credits)</li>
+<li>Settings and match history created during play</li>
+</ul>
+<p>In the current build this data never leaves your device. In the tracking build, the gameplay stats listed in §2 are also sent to our backend; your full save file itself stays on your device. Local data is deleted when you uninstall the app or clear the app's data.</p>
 
-<h2>4. Permissions</h2>
-<p>The current build requests no device permissions beyond what the operating system requires to run the game and save progress locally. (The verified Android prototype build requests <strong>zero</strong> permissions.) It does not access your camera, microphone, contacts, or precise location.</p>
+<h2>5. How we use collected information</h2>
+<p>Gameplay data collected by the tracking build is used only to:</p>
+<ul>
+<li>Improve the game — find what players like and dislike, spot broken or unbalanced features, and decide what to fix or build next.</li>
+<li>Award in-game rewards fairly, based on real play. Rewards are delivered through personal one-time redeem codes tied to your player ID; each code works once, for you only.</li>
+<li>Review play statistics — per-player stat sheets and rolled-up summaries across players (for example: most-played modes and maps, where players drop off, and which features break).</li>
+<li>Fix crashes and technical problems.</li>
+</ul>
+<p>We do not use this data for advertising, and we do not build advertising profiles from it.</p>
 
-<h2>5. Third parties and SDKs</h2>
-<p>The current build includes <strong>no third-party analytics, advertising, social-login, or tracking SDKs</strong>, and sends no data to any third party. The game engine (Godot) does not phone home with your gameplay data. The only third-party service involved is the app store itself (Google Play), whose own privacy policy governs your download and your store account.</p>
+<h2>6. Sharing and service providers</h2>
+<p>We do <strong>not</strong> sell or share your data with third parties for their own use. The only outside party that handles gameplay data is our backend hosting provider (currently planned: Supabase), which stores and processes it <strong>on our behalf</strong> so the game can work as described. The game engine (Godot) does not phone home with your gameplay data. The app store itself (Google Play) has its own privacy policy, which governs your download and your store account.</p>
 
-<h2>6. Purchases</h2>
+<h2>7. How long we keep it (retention)</h2>
+<p>We keep gameplay data <strong>while it is needed</strong> for the purposes in §5 — improving the game and awarding rewards fairly. Feedback and bug reports are kept while the reported issue is being worked on. Aggregated, de-identified summaries (totals and averages that do not identify any player) may be kept longer. You can ask us to delete your collected gameplay data at any time — see §12.</p>
+
+<h2>8. Permissions</h2>
+<p>The current build requests <strong>no device permissions</strong> beyond what the operating system requires to run the game and save progress locally (the verified Android build requests <strong>zero</strong> permissions). The tracking build will request <strong>internet access</strong> so it can send the gameplay data described in §2. No version accesses your camera, microphone, contacts, or precise location.</p>
+
+<h2>9. Purchases</h2>
 <p>The current build contains <strong>no in-app purchases and no real-money transactions</strong>. In-game "Credits" are earned by playing and cannot be bought, sold, or exchanged for real money.</p>
-<p><em>Applies only if in-app purchases ship:</em> the Game's design includes optional purchases (for example, a Season Pass). If purchases are included in a released version: payments will be processed entirely by Google Play — we will never see or store your card details; Google Play shares a purchase confirmation with the Game — the item purchased and a purchase token — so the Game can deliver what you bought; and optional purchases never change who wins a match — they are limited to cosmetics, convenience, choice, and earlier access, per the Game's published no-pay-to-win design. This policy will be updated and re-published <strong>before</strong> any version containing purchases is released.</p>
+<p><strong>Applies only if in-app purchases ship:</strong> the Game's design includes optional purchases (for example, a Season Pass). If purchases are included in a released version:</p>
+<ul>
+<li>Payments will be processed entirely by Google Play — we will never see or store your card details.</li>
+<li>Google Play shares a purchase confirmation with the Game — the item purchased and a purchase token — so the Game can deliver what you bought. We never receive or store your payment card details.</li>
+<li>Optional purchases never change who wins a match; they are limited to cosmetics, convenience, choice, and earlier access, per the Game's published no-pay-to-win design.</li>
+</ul>
+<p>This policy will be updated and re-published <strong>before</strong> any version containing purchases is released.</p>
 
-<h2>7. Online features</h2>
-<p>The current build has <strong>no online features</strong>: no multiplayer, no clans, no chat, and no user-generated content shared with other players.</p>
-<p><em>Applies only if these features ship:</em> planned features such as PvP and clan chat are not in the current build. If they ship, this policy will be updated first to describe exactly: what account information is created and stored and where; what squad/roster data is shared with other players so matches can happen; what chat messages are stored, where, and for how long; the moderation, blocking, and reporting tools available to players; how long data is kept; and how to delete an account, its messages, and its data.</p>
+<h2>10. Online features</h2>
+<p>The current build has <strong>no online features</strong>: no multiplayer, no clans, no chat, and no user-generated content shared with other players. The tracking build adds gameplay-data reporting (§2) only — it does not by itself add multiplayer or chat.</p>
+<p><strong>Applies only if these features ship:</strong> planned features such as async PvP and clan chat are not in the current build. If they ship, this policy will be updated first to describe exactly: what account information is created and stored and where; what squad/roster data is shared with other players so matches can happen; what chat messages are stored, where, and for how long; the moderation, blocking, and reporting tools available to players; how long data is kept; and how to delete an account, its messages, and its data.</p>
 
-<h2>8. Children</h2>
-<p>The game is a tactical strategy/manager game with simulated, non-graphic combat between 3D characters (no blood or gore in the current build). It is not directed at children under 13, and because the current build collects no data at all, no data about children (or anyone else) is collected. We do not knowingly collect personal information from anyone. The store age rating for the shipping build is shown on the game's Google Play store page.</p>
+<h2>11. Children</h2>
+<p>The game is a tactical strategy/manager game with simulated, non-graphic combat between 3D characters (no blood or gore in the current build). It is not directed at children under 13. We do not knowingly collect personal information from children under 13; the tracking build collects only the gameplay and technical data listed in §2, which contains no name or contact information. The store age rating for the shipping build is shown on the game's Google Play store page.</p>
 
-<h2>9. Not in the current build (so: no data practice exists for these)</h2>
-<p>Accounts / cloud saves · in-app purchases · advertising · analytics / crash reporting · multiplayer / PvP opponent data · clan chat or any user-generated content · push notifications · location services. If any of these ship in a future version, this policy will be revised <strong>before</strong> release to cover them, and the revision date above will change.</p>
+<h2>12. Your choices and data deletion</h2>
+<p>For the current build, we hold no data about you, so there is nothing for us to delete; you can remove all locally saved game data at any time by deleting the Game or clearing its app data in your device settings.</p>
+<p>For the tracking build: you may ask questions about your collected gameplay data, or request its deletion, at any time by emailing <strong>ballinlandscaping@gmail.com</strong>. Deletion requests will be completed within 30 days. Uninstalling the Game stops any further collection.</p>
+<p><strong>Applies only if accounts ship:</strong> if a future version adds accounts, you will also be able to delete your account and its associated data from inside the game. This policy will be updated with the exact steps before that version is released.</p>
 
-<h2>10. Your choices and data deletion</h2>
-<p>Because the current Game collects nothing, there is nothing for us to delete. You can remove all locally saved game data at any time by deleting the Game or clearing its app data in your device settings.</p>
-<p><em>Applies only if accounts ship:</em> if a future version adds accounts, you will be able to delete your account and its associated data from inside the game, and you can also request deletion at any time by emailing ballinlandscaping@gmail.com. Deletion requests will be completed within 30 days. This policy will be updated with the exact steps before that version is released.</p>
+<h2>13. Changes to this policy</h2>
+<p>If a future version of the game changes any data practice, this policy will be updated and the new version posted at the same URL before that version ships. The status/date line at the top will always reflect the current version. (This tracking-build version was prepared on December 3, 2026, ahead of the tracking build's release, as §1 describes.)</p>
 
-<h2>11. Changes to this policy</h2>
-<p>If a future version of the game changes any data practice, this policy will be updated and the new version posted at the same URL before that version ships. The "prepared / last updated" date at the top will always reflect the current version.</p>
-
-<h2>12. Contact</h2>
-<p>Questions about this policy: ballinlandscaping@gmail.com. Developer: PromptPimp Apps. Because the current build collects no data, there is no collected data to request, export, or delete; local save data is removed by uninstalling the app or clearing its storage (see §3).</p>
+<h2>14. Contact</h2>
+<p>Questions about this policy, or requests about your data: <strong>ballinlandscaping@gmail.com</strong>. Developer: <strong>PromptPimp Apps</strong>.</p>
 
 </body>
 </html>
